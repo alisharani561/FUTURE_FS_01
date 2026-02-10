@@ -1,0 +1,298 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  /*background-color: rgb(75, 226, 176);*/
+  background-color: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* @media screen and (width<800){
+    body{
+        background-color: white;
+        color: black;
+    }
+} */
+
+/*for  navigation section*/
+.img-logo {
+  height: 80px;
+  width: 80px;
+}
+
+.summery {
+  display: grid;
+  text-align: start;
+  justify-items: flex-start;
+  padding: 50px;
+}
+
+.nav {
+  display: flex;
+  height: 90px;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgba(54, 53, 53, 0.616);
+  width: 100%;
+}
+
+.nav.sticky {
+  position: fixed;
+}
+
+.nav__links {
+  margin-top: 25px;
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 40%;
+  color: white;
+}
+.nav__links:hover {
+  box-shadow: 0 0 8em rgb(167, 4, 167);
+}
+.nav__link {
+  color: white;
+  text-decoration: none;
+}
+.nav__link:hover {
+  font-size: 30px;
+  border-radius: 20px;
+  color: rgb(135, 35, 111);
+}
+
+/*for home section*/
+.section1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px;
+}
+
+.section1-img {
+  height: 400px;
+  width: 600px;
+  margin: 30px;
+  box-shadow: 0 0 5em rgb(167, 4, 167);
+  border-radius: 0 20% 0 20%;
+}
+.section {
+  padding: 2rem 2rem;
+  border-top: 1px solid #ddd;
+  transition:
+    transform 1s,
+    opacity 1s;
+}
+
+.name {
+  color: rgb(190, 21, 196);
+}
+
+.name1 {
+  font-size: 90px;
+}
+
+.idSection {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+  margin-right: 50px;
+  border-radius: 20px;
+}
+
+.idImg {
+  height: auto;
+  width: 50px;
+  justify-content: center;
+}
+
+.idBtn {
+  border-radius: 10px;
+  border: none;
+}
+
+.para {
+  font-size: 30px;
+  margin-top: 5px;
+}
+
+/*for qualification section*/
+.qualification {
+  justify-content: center;
+  padding: 3rem 10rem;
+}
+
+.qua {
+  justify-items: center;
+  border: black solid;
+  border-radius: 30px;
+  height: auto;
+  margin-left: 30%;
+  margin-right: 30%;
+  font-size: 30px;
+  box-shadow: 0 0 1em rgb(167, 4, 167);
+  margin-top: 20px;
+}
+
+.qua-head {
+  margin-left: 38%;
+  font-size: 50px;
+  /*margin-bottom: 10px;*/
+  margin-top: 80px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.img {
+  height: auto;
+  width: 50px;
+}
+
+.imgs {
+  height: auto;
+  width: 180px;
+  justify-items: center;
+  margin-left: 40%;
+}
+
+/*for about section*/
+.about {
+  justify-content: center;
+  padding: 15rem, 17rem;
+  margin-left: 50px;
+  margin-top: 10%;
+}
+
+.about-me {
+  justify-items: center;
+  margin-top: 120px;
+  font-size: 100px;
+  margin-left: 35%;
+  color: rgb(113, 22, 103);
+  margin-bottom: 2%;
+}
+
+.img1 {
+  height: auto;
+  width: 500px;
+  justify-items: center;
+  margin-left: 35%;
+  margin-top: 20px;
+  margin-bottom: 10%;
+}
+.para-about {
+  font-size: 35px;
+}
+.para-about:hover {
+  font-size: 40px;
+}
+
+/*for skill section*/
+.skills {
+  justify-items: center;
+  padding: 6rem 20rem;
+}
+
+.skill-head {
+  margin-left: 0%;
+  font-size: 100px;
+  margin-bottom: 30px;
+}
+
+.lang {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-left: 80px;
+  margin-top: 20px;
+}
+
+.img-l {
+  height: auto;
+  width: 120px;
+}
+
+.img-t {
+  height: auto;
+  width: 120px;
+}
+
+.tools {
+  display: flex;
+  gap: 80px;
+  margin-top: 20px;
+}
+
+.head-t {
+  justify-content: center;
+  font-size: 100px;
+}
+
+.btn--scroll-to {
+  border: none;
+
+  color: green;
+  background: none;
+  font-size: 22px;
+  margin-top: 30px;
+}
+
+/* project */
+.project {
+  justify-items: center;
+  padding: 7rem 20rem;
+  margin-top: 20px;
+}
+
+.project-div {
+  border: black;
+  border-radius: 50px;
+  box-shadow: 0 0 1em rgb(167, 4, 167);
+  margin-top: 10px;
+  justify-items: center;
+  width: 55%;
+  height: auto;
+  justify-content: center;
+}
+
+.par {
+  font-size: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-left: 20px;
+}
+
+.imge {
+  height: auto;
+  width: 150px;
+  margin-right: 45%;
+  margin-left: 220px;
+}
+
+.see-more {
+  justify-items: center;
+  border: none;
+  border-radius: 20px;
+  width: 150px;
+  height: 50px;
+  cursor: pointer;
+  background-color: rgb(143, 23, 141);
+  font-size: 25px;
+  margin-left: 43%;
+  margin-top: 20px;
+}
+
+.see-more:hover {
+  background-color: rgb(100, 58, 91);
+}
+
+.heads {
+  font-size: 100px;
+}
+
+.hidden {
+  display: none;
+}
