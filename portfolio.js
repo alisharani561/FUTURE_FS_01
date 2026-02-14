@@ -5,7 +5,20 @@ const guessNumber = document.querySelector(".guess-number");
 const library = document.querySelector(".library");
 const seeMore = document.querySelector(".see-more");
 const seeLess = document.querySelector(".see-less");
+// const comfort = document.querySelector(".eye-comfort");
+const darkMode = document.querySelector(".dark-button");
+const body = document.body;
 const a = 10;
+// dark.classList.add("hidden");
+darkMode.addEventListener("click", function () {
+  body.classList.toggle("dark-mode");
+  if (body.classList.contains("dark-mode")) {
+    darkMode.innerText = "toggle light mode";
+  } else {
+    darkMode.innerText = "toggle dark mode";
+  }
+  console.log("hello");
+});
 guessNumber.classList.add("hidden");
 library.classList.add("hidden");
 seeLess.classList.add("hidden");
@@ -21,6 +34,7 @@ seeLess.addEventListener("click", function () {
   seeMore.classList.remove("hidden");
   seeLess.classList.add("hidden");
 });
+
 document.querySelector(".nav__links").addEventListener("click", function (e) {
   if (e.target.classList.contains("nav__link")) {
     console.log("clicked");

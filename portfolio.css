@@ -2,21 +2,17 @@
   padding: 0;
   margin: 0;
 }
-
 body {
-  /*background-color: rgb(75, 226, 176);*/
   background-color: black;
   color: white;
   font-family: Arial, Helvetica, sans-serif;
 }
-
-/* @media screen and (width<800){
+/* @media screen and (width<800)
     body{
         background-color: white;
         color: black;
     }
 } */
-
 /*for  navigation section*/
 .img-logo {
   height: 80px;
@@ -58,13 +54,22 @@ body {
 .nav__link {
   color: white;
   text-decoration: none;
+
+  transition: all 0.2s;
 }
 .nav__link:hover {
-  font-size: 30px;
+  transform: scale(1.2);
   border-radius: 20px;
-  color: rgb(135, 35, 111);
+  color: rgba(135, 35, 112, 0.644);
 }
-
+/* .dark-mode {
+  box-shadow: 0 0 2rem rgb(145, 145, 76);
+} */
+.dark-mode {
+  width: 40px;
+  height: auto;
+  border-radius: 20px 20px 20px 20px;
+}
 /*for home section*/
 .section1 {
   display: flex;
@@ -128,15 +133,17 @@ body {
 }
 
 .qua {
-  justify-items: center;
+  justify-content: center;
+  align-items: center;
   border: black solid;
   border-radius: 30px;
   height: auto;
   margin-left: 30%;
   margin-right: 30%;
-  font-size: 30px;
+  font-size: 20px;
   box-shadow: 0 0 1em rgb(167, 4, 167);
   margin-top: 20px;
+  padding: 10px;
 }
 
 .qua-head {
@@ -194,13 +201,12 @@ body {
 /*for skill section*/
 .skills {
   justify-items: center;
-  padding: 6rem 20rem;
+  padding: 10rem 15rem;
 }
 
 .skill-head {
-  margin-left: 0%;
   font-size: 100px;
-  margin-bottom: 30px;
+  margin-bottom: 40px;
 }
 
 .lang {
@@ -208,15 +214,29 @@ body {
   justify-content: center;
   gap: 80px;
   margin-left: 80px;
-  margin-top: 20px;
+  margin-top: 30px;
 }
 
 .img-l {
   height: auto;
   width: 120px;
+  background-color: rgb(231, 228, 228);
+  transition: all 0.4s;
 }
-
+.img-l:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 3rem purple;
+}
+.language {
+  background-color: rgb(228, 218, 218);
+  transition: all 0.4s;
+}
+.language:hover {
+  box-shadow: 0 0 3rem purple;
+  transform: scale(1.2);
+}
 .img-t {
+  transition: all 0.4s;
   height: auto;
   width: 120px;
 }
@@ -224,12 +244,18 @@ body {
 .tools {
   display: flex;
   gap: 80px;
-  margin-top: 20px;
+  margin-top: 40px;
+  margin-left: 50px;
 }
-
+.img-t:hover {
+  box-shadow: 0 0 3rem purple;
+  transform: scale(1.2);
+}
 .head-t {
   justify-content: center;
   font-size: 100px;
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .btn--scroll-to {
@@ -240,7 +266,6 @@ body {
   font-size: 22px;
   margin-top: 30px;
 }
-
 /* project */
 .project {
   justify-items: center;
